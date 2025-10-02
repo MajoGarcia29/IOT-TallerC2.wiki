@@ -63,11 +63,12 @@ Devuelve un formulario HTML para la configuración de WiFi cuando el ESP32 está
 ### POST `/configure`  
 Recibe un JSON con las credenciales de red WiFi:  
 
-```json
+```
 {
   "ssid": "NOMBRE_RED",
   "password": "CONTRASEÑA"
 }
+```
 
 ### Endpoint `/reset`
 Este endpoint se encarga de restablecer el dispositivo a su estado inicial de configuración.
