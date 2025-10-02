@@ -124,6 +124,12 @@ Tras el reinicio, como ya no existen credenciales guardadas, el dispositivo arra
 
 De esta forma, el portal cautivo vuelve a estar disponible para configurar nuevas credenciales de red.
 
+![Imagen de WhatsApp 2025-10-01 a las 23 34 58_9ab1bc36](https://github.com/user-attachments/assets/e3895c24-48ad-4c25-ab78-33ac15bde298)
+
+![Imagen de WhatsApp 2025-10-01 a las 23 35 05_f3f60396](https://github.com/user-attachments/assets/74666b37-446e-48ae-95a8-096f701c5211)
+
+![Imagen de WhatsApp 2025-10-01 a las 23 35 33_2fea55ff](https://github.com/user-attachments/assets/630f8e0f-3acb-47ea-a3bd-5881197d975a)
+
 
 ## Diagrama de Secuencia
 
