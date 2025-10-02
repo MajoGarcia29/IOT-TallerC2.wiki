@@ -81,8 +81,7 @@ El uso de Preferences permite cumplir con el requisito de usar memoria no volát
 A continuación se muestra el flujo de comunicación entre el **cliente**, el **ESP32** y el **broker MQTT**.  
 
 
-<img src="
-<img width="2316" height="2658" alt="_Diagrama de flujo" src="https://github.com/user-attachments/assets/635b2645-ed5f-479f-ac7e-9184d2ba450f" />
-" alt="Diagrama de secuencia" width="600"/>
+<img src="https://github.com/user-attachments/assets/635b2645-ed5f-479f-ac7e-9184d2ba450f" alt="Diagrama de flujo" width="400"/>
+
 
 ---
