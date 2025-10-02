@@ -46,6 +46,8 @@ Recibe un JSON con las credenciales de red WiFi:
 }
 
 
+
+
 # Manejo de credenciales en memoria no volátil (NVS)
 
 Cuando el usuario ingresa un SSID y password:
