@@ -63,34 +63,71 @@ Devuelve un formulario HTML para la configuración de WiFi cuando el ESP32 está
 ### POST `/configure`  
 Recibe un JSON con las credenciales de red WiFi:  
 
-```
+```json
 {
   "ssid": "NOMBRE_RED",
   "password": "CONTRASEÑA"
 }
+
+
+## Manejo de credenciales en memoria no volátil (NVS)
+
+Cuando el usuario ingresa un SSID y contraseña:
+
 ```
+prefs.putString("ssid", ssid);
+prefs.putString("password", pass);
+```
+
+Eso guarda en la NVS (parte de la memoria Flash). Es decir, queda grabado como:
+
+```
+"ssid" → MiWiFi
+"password" → 12345678
+```
+
+Luego, cuando el ESP32 arranca otra vez:
+
+```
+String ssid = prefs.getString("ssid", "");
+String pass = prefs.getString("password", "");
+
+```
+
+Se recuperan esos valores desde la memoria Flash:
+
+- Si existen → el ESP32 se conecta automáticamente al WiFi.
+
+- Si no existen → arranca en modo AP para pedir credenciales.
+
+El uso de Preferences permite cumplir con el requisito de usar memoria no volátil para almacenar la configuración.
 
 ### Endpoint `/reset`
-Este endpoint se encarga de restablecer el dispositivo a su estado inicial de configuración.
+
+Este endpoint se encarga de restablecer el dispositivo a su estado inicial de configuración.  
 Al ejecutarlo, realiza los siguientes pasos:
 
-Elimina todas las credenciales almacenadas en la memoria no volátil (NVS):
+1. **Elimina todas las credenciales almacenadas en la memoria no volátil (NVS)**:  
+   - Se borra el espacio de nombres (`prefs.clear()`), eliminando el `ssid` y la `password` guardados.  
+   - Esto asegura que el ESP32 ya no recuerde la red WiFi previamente configurada.  
 
-Se borra el espacio de nombres (prefs.clear()), eliminando el ssid y la password guardados.
+2. **Responde al cliente con un JSON** confirmando la operación**:  
+   ```json
+   {
+     "success": true,
+     "message": "Credenciales borradas. Reiniciando..."
+   }
 
-Esto asegura que el ESP32 ya no recuerde la red WiFi previamente configurada.
+3. **Reinicia automáticamente el ESP32 (ESP.restart())**:
 
-Responde al cliente con un JSON confirmando la operación:
+Tras el reinicio, como ya no existen credenciales guardadas, el dispositivo arranca en modo Access Point (AP).
 
-```
-{
-  "success": true,
-  "message": "Credenciales borradas. Reiniciando..."
-}
-```
+De esta forma, el portal cautivo vuelve a estar disponible para configurar nuevas credenciales de red.
 
-3. Reinicia automáticamente el ESP32 (ESP.restart()):
 
-- Tras el reinicio, como ya no existen credenciales guardadas, el dispositivo arranca en modo Access Point (AP).
+## Diagrama de Secuencia
 
-- De esta forma, el portal cautivo vuelve a estar disponible para configurar nuevas credenciales de red.
+A continuación se muestra el flujo de comunicación entre el cliente, el ESP32 y el broker MQTT.
+
+<img src="https://github.com/user-attachments/assets/635b2645-ed5f-479f-ac7e-9184d2ba450f" alt="Diagrama de flujo" style="width:30%;"/>
+
