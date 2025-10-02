@@ -1,19 +1,17 @@
-# Proyecto: Control de Carro con ESP32 vía HTTP y MQTT
+# Proyecto: Diseño e Implementación de un Sistema IoT con Configuración Dinámica de Red WiFi en ESP32”
 
 Autores: Maria Jose Garcia, Axel Daniel Bedoya, Sara Zuluaga
-Este proyecto implementa un sistema en el que el ESP32 recibe instrucciones a través de peticiones **HTTP** y las publica en un **broker MQTT**.  
-El ESP32 puede almacenar credenciales WiFi en memoria, permitiendo reconectarse automáticamente tras un reinicio.  
-También se exponen endpoints de configuración y healthcheck para verificar el estado del dispositivo.
-
----
 
 ## Introducción
-El ESP32 se configuró para recibir comandos mediante un servidor HTTP y luego publicarlos en un **servidor MQTT**.  
-Se probaron diferentes escenarios para validar la persistencia de la configuración y la conectividad:
 
-Este proyecto implementa el control de un carro usando peticiones **HTTP** en lugar de Bluetooth, y la integración con **MQTT** para publicar las instrucciones recibidas.  
-El ESP32 puede recibir instrucciones de movimiento (adelante, atrás, giro derecha, giro izquierda) con parámetros de **velocidad** y **duración** (máximo 5 segundos).  
-También se exponen endpoints de configuración y healthcheck para verificar el estado del dispositivo.
+En el marco del desarrollo de soluciones de Internet de las Cosas (IoT), los dispositivos deben ofrecer al usuario final mecanismos sencillos y eficientes para su configuración, evitando procesos técnicos complejos como la reprogramación del microcontrolador. Con este propósito, se diseñó e implementó una solución IoT basada en el microcontrolador **ESP32**, cuyo objetivo principal es permitir la configuración dinámica de la red WiFi mediante una interfaz amigable.  
+
+La propuesta consiste en que, en ausencia de credenciales almacenadas, el ESP32 inicie en modo *Access Point (AP)* y despliegue un portal cautivo o interfaz web local. A través de este portal, el usuario podrá registrar las credenciales de la red (SSID y contraseña), las cuales se almacenarán en memoria no volátil (EEPROM o SPIFFS), garantizando que el dispositivo pueda reconectarse automáticamente sin necesidad de intervención adicional.  
+
+Este proyecto contempla no solo la implementación técnica en **Arduino**, sino también la aplicación de buenas prácticas de ingeniería, documentación detallada del diseño (diagramas UML, esquemáticos eléctricos y código comentado), y la validación funcional mediante prototipado. Asimismo, se incluye la documentación de los endpoints expuestos para interacción con el sistema, la colección de pruebas en Postman y el repositorio en GitHub con la respectiva Wiki/README.  
+
+En síntesis, esta solución busca demostrar cómo un enfoque metodológico en IoT puede facilitar la usabilidad de los dispositivos conectados, al tiempo que cumple con estándares de diseño, escalabilidad y documentación exigidos en proyectos académicos y profesionales.
+
 
 ---
 -  Prueba de reinicio: se apagó y volvió a encender el ESP32 y se comprobó que las credenciales WiFi se guardaron correctamente en memoria, ya que se reconectó de manera exitosa.  
