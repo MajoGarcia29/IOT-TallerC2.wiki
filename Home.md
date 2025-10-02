@@ -68,6 +68,25 @@ Recibe un JSON con las credenciales de red WiFi:
   "password": "CONTRASEÑA"
 }
 
+### Endpoint `/reset`
+
+Este endpoint se encarga de restablecer el dispositivo a su estado inicial de configuración.  
+Al ejecutarlo, realiza los siguientes pasos:
+
+1. **Elimina todas las credenciales almacenadas en la memoria no volátil (NVS)**:  
+   - Se borra el espacio de nombres (`prefs.clear()`), eliminando el `ssid` y la `password` guardados.  
+   - Esto asegura que el ESP32 ya no recuerde la red WiFi previamente configurada.  
+
+2. **Responde al cliente con un JSON** confirmando la operación:  
+   ```json
+   {
+     "success": true,
+     "message": "Credenciales borradas. Reiniciando..."
+   }
+3. **Reinicia automáticamente el ESP32 (ESP.restart())**:
+    - Tras el reinicio, como ya no existen credenciales guardadas, el dispositivo          arranca en modo Access Point (AP).
+
+    - De esta forma, el portal cautivo vuelve a estar disponible para configurar nuevas credenciales de red.
 
 ## Manejo de credenciales en memoria no volátil (NVS)
 
