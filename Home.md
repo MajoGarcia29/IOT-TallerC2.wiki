@@ -63,10 +63,12 @@ Devuelve un formulario HTML para la configuración de WiFi cuando el ESP32 está
 ### POST `/configure`  
 Recibe un JSON con las credenciales de red WiFi:  
 
+```json
 {
   "ssid": "NOMBRE_RED",
   "password": "CONTRASEÑA"
 }
+
 
 ### Endpoint `/reset`
 
@@ -92,18 +94,27 @@ Al ejecutarlo, realiza los siguientes pasos:
 
 Cuando el usuario ingresa un SSID y contraseña:
 
+```json
+{
 prefs.putString("ssid", ssid);
 prefs.putString("password", pass);
+}
 
 Eso guarda en la NVS (parte de la memoria Flash). Es decir, queda grabado como:
 
+```json
+{
 "ssid" → MiWiFi
 "password" → 12345678
+}
 
 Luego, cuando el ESP32 arranca otra vez:
 
+```json
+{
 String ssid = prefs.getString("ssid", "");
 String pass = prefs.getString("password", "");
+}
 
 Se recuperan esos valores desde la memoria Flash:
 
