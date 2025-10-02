@@ -44,3 +44,31 @@ Recibe un JSON con las credenciales de red WiFi:
   "ssid": "NOMBRE_RED",
   "password": "CONTRASEÑA"
 }
+
+
+# Manejo de credenciales en memoria no volátil (NVS)
+
+Cuando el usuario ingresa un SSID y password:
+prefs.putString("ssid", ssid);
+prefs.putString("password", pass);
+Eso guarda en la NVS (parte de la memoria Flash).
+Es decir, queda grabado como:
+
+
+```arduino
+"ssid" → MiWiFi
+"password" → 12345678
+
+
+Luego, cuando el ESP32 arranca otra vez:
+
+```cpp
+String ssid = prefs.getString("ssid", "");
+String pass = prefs.getString("password", "");
+
+Se recuperan esos valores desde la memoria Flash:
+
+Si existen → el ESP32 se conecta automáticamente al WiFi.
+Si no existen → arranca en modo AP para pedir credenciales.
+El uso de Preferences permite cumplir con el requisito de usar memoria no volátil para almacenar la configuración.
+
