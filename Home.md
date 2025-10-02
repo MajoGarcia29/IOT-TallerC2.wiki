@@ -1,5 +1,6 @@
 # Proyecto: Control de Carro con ESP32 vía HTTP y MQTT
 
+Autores: Maria Jose Garcia, Axel Daniel Bedoya, Sara Zuluaga
 Este proyecto implementa un sistema en el que el ESP32 recibe instrucciones a través de peticiones **HTTP** y las publica en un **broker MQTT**.  
 El ESP32 puede almacenar credenciales WiFi en memoria, permitiendo reconectarse automáticamente tras un reinicio.  
 También se exponen endpoints de configuración y healthcheck para verificar el estado del dispositivo.
