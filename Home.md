@@ -94,11 +94,11 @@ Al ejecutarlo, realiza los siguientes pasos:
 
 Cuando el usuario ingresa un SSID y contraseña:
 
-```json
-{
+```
+
 prefs.putString("ssid", ssid);
 prefs.putString("password", pass);
-}
+
 
 Eso guarda en la NVS (parte de la memoria Flash). Es decir, queda grabado como:
 
