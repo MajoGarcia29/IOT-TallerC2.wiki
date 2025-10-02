@@ -45,7 +45,7 @@ json
   "ssid": "NOMBRE_RED",
   "password": "CONTRASEÑA"
 }
-´´´
+``` 
 
 
 
@@ -61,13 +61,14 @@ Es decir, queda grabado como:
 ```arduino
 "ssid" → MiWiFi
 "password" → 12345678
-
+``` 
 
 Luego, cuando el ESP32 arranca otra vez:
 
 ```cpp
 String ssid = prefs.getString("ssid", "");
 String pass = prefs.getString("password", "");
+``` 
 
 Se recuperan esos valores desde la memoria Flash:
 
