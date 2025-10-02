@@ -81,7 +81,7 @@ Esto asegura que el ESP32 ya no recuerde la red WiFi previamente configurada.
 
 Responde al cliente con un JSON confirmando la operación:
 
-```json
+```
 {
   "success": true,
   "message": "Credenciales borradas. Reiniciando..."
