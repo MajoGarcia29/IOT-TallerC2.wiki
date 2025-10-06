@@ -19,7 +19,7 @@ En síntesis, esta solución busca demostrar cómo un enfoque metodológico en I
 - **Prueba de reinicio:** se apagó y volvió a encender el ESP32 y se comprobó que las credenciales WiFi se guardaron correctamente en memoria, ya que se reconectó de manera exitosa.  
 - **Validación de conexión:** pruebas de conectividad al broker y servidor.  
 - **Integración con Arduino IDE:** verificación de la correcta carga del firmware y conexión del ESP32.  
-- **Diagrama de secuencia:** se documenta el flujo de comunicación entre el cliente, el ESP32 y el broker MQTT.  
+- **Diagrama de secuencia:** se documenta el flujo de comunicación entre el cliente y el ESP32 .  
 
 Aquí se incluyen imágenes de cada prueba realizada:  
 
