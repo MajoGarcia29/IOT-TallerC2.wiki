@@ -40,6 +40,13 @@ Muestra mensaje de guardado y reiniciado:
 ---
 
 ## Puntos importantes del código  
+### El handler `send(e)` se encarga de controlar el comportamiento del formulario en la interfaz web del ESP32.  
+Su funcionamiento es el siguiente:
+
+1. **Evita la recarga de la página** al presionar el botón **“Guardar”**.  
+2. **Envía los datos del formulario** (SSID y contraseña) como un objeto **JSON** al endpoint `/configure` del ESP32.  
+3. **Espera la respuesta del ESP32**, por ejemplo: `"Credenciales guardadas correctamente"`.  
+4. **Muestra un mensaje** con `alert()` usando el contenido de la respuesta.
 
 ### Uso de Preferences (NVS)  
 Se almacenan las credenciales en memoria no volátil (flash), lo que permite que el ESP32 recuerde la red WiFi incluso después de reiniciar. Esto es superior a EEPROM, ya que **Preferences** maneja la memoria en bloques y ofrece mayor seguridad.  
@@ -62,6 +69,8 @@ La implementación de endpoints es acertada, ofreciendo flexibilidad para integr
 - `/reset` → borra credenciales y reinicia.  
 
 Esto facilita la integración con aplicaciones móviles o servicios externos.  
+
+
 
 ---
 
