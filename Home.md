@@ -24,8 +24,7 @@ En síntesis, esta solución busca demostrar cómo un enfoque metodológico en I
 Aquí se incluyen imágenes de cada prueba realizada:  
 
 ![Imagen de WhatsApp 2025-10-01 a las 23 14 48_33a94830](https://github.com/user-attachments/assets/e6e1348a-00c6-469c-88ce-fb4c1e1ee90d)
-
-<img src="https://github.com/user-attachments/assets/f53269b2-2db0-454b-9702-ec28d93d2796" alt="Imagen 1" width="300"/>  
+ 
 <img src="https://github.com/user-attachments/assets/777f16aa-e955-4c45-b22e-7782e1277e71" alt="Imagen 2" width="300"/>  
 
 ![Imagen de WhatsApp 2025-10-01 a las 22 21 55_a7c572ec](https://github.com/user-attachments/assets/8f9a04d7-65bd-4d4e-abdf-bbd0587353d5)  
