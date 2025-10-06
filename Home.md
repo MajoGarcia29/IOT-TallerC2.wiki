@@ -141,7 +141,7 @@ De esta forma, el portal cautivo vuelve a estar disponible para configurar nueva
 
 ## Diagrama de Secuencia
 
-A continuación se muestra el flujo de comunicación entre el cliente, el ESP32 y el broker MQTT.
+A continuación se muestra el flujo de comunicación entre el cliente y el ESP32.
 
 <img src="https://github.com/user-attachments/assets/635b2645-ed5f-479f-ac7e-9184d2ba450f" alt="Diagrama de flujo" style="width:30%;"/>
 
