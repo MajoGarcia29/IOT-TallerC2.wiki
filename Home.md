@@ -154,10 +154,3 @@ A continuación se muestra el flujo de comunicación entre el cliente y el ESP32
 
 <img src="https://github.com/user-attachments/assets/635b2645-ed5f-479f-ac7e-9184d2ba450f" alt="Diagrama de flujo" style="width:30%;"/>
 
-El handler `send(e)` se encarga de controlar el comportamiento del formulario en la interfaz web del ESP32.  
-Su funcionamiento es el siguiente:
-
-1. **Evita la recarga de la página** al presionar el botón **“Guardar”**.  
-2. **Envía los datos del formulario** (SSID y contraseña) como un objeto **JSON** al endpoint `/configure` del ESP32.  
-3. **Espera la respuesta del ESP32**, por ejemplo: `"Credenciales guardadas correctamente"`.  
-4. **Muestra un mensaje** con `alert()` usando el contenido de la respuesta.
