@@ -25,7 +25,14 @@ Aquí se incluyen imágenes de cada prueba realizada:
 
 ![Imagen de WhatsApp 2025-10-01 a las 23 14 48_33a94830](https://github.com/user-attachments/assets/e6e1348a-00c6-469c-88ce-fb4c1e1ee90d)
  
-<img src="https://github.com/user-attachments/assets/777f16aa-e955-4c45-b22e-7782e1277e71" alt="Imagen 2" width="300"/>  
+<img width="666" height="807" alt="Captura de pantalla 2025-10-06 072545" src="https://github.com/user-attachments/assets/e2e2244b-083b-453e-8cf2-d2786b358691" />
+
+Se registran las credenciales:
+<img width="641" height="750" alt="Captura de pantalla 2025-10-06 072624" src="https://github.com/user-attachments/assets/93954c8b-d62f-4c68-9ede-e3f6c5a89e71" />
+
+Muestra mensaje de guardado y reiniciado:
+<img width="641" height="730" alt="Captura de pantalla 2025-10-06 072659" src="https://github.com/user-attachments/assets/c0f2aa0e-7373-48eb-892e-f9230740ed59" />
+
 
 ![Imagen de WhatsApp 2025-10-01 a las 22 21 55_a7c572ec](https://github.com/user-attachments/assets/8f9a04d7-65bd-4d4e-abdf-bbd0587353d5)  
 ![Imagen de WhatsApp 2025-10-01 a las 22 22 38_f48be849](https://github.com/user-attachments/assets/39879018-3315-4d1c-9f56-a95a183bfdb2)  
