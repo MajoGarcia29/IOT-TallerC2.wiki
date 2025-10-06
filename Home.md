@@ -28,8 +28,6 @@ Aquí se incluyen imágenes de cada prueba realizada:
 <img width="666" height="807" alt="Captura de pantalla 2025-10-06 072545" src="https://github.com/user-attachments/assets/e2e2244b-083b-453e-8cf2-d2786b358691" />
 
 Se registran las credenciales:
-
-
 <img width="641" height="750" alt="Captura de pantalla 2025-10-06 072624" src="https://github.com/user-attachments/assets/93954c8b-d62f-4c68-9ede-e3f6c5a89e71" />
 
 Muestra mensaje de guardado y reiniciado:
